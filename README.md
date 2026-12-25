@@ -62,6 +62,18 @@ Filter the Fieldnotes review to high-priority findings, then open the swallowed-
 
 </details>
 
+<details>
+<summary><strong>Watch Motion Studio</strong> · Try an effect and get the code</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/walkthroughs/motion-studio.webp">
+  <img src="assets/walkthroughs/motion-studio.gif" width="900" alt="Motion Studio opens Neural Loom, pins the Audit Lineage route to light the lattice, and shows the standalone React and TypeScript component.">
+</picture>
+
+Open Neural Loom, pin Audit Lineage to route a pulse through the lattice, and get the standalone React component. [Try Neural Loom](https://motion-studio-flame.vercel.app/?effect=neural-loom) · [Open the full-size GIF](assets/walkthroughs/motion-studio.gif?raw=true).
+
+</details>
+
 ## What I'm building
 
 <a href="https://www.anwe.sh/builds">
