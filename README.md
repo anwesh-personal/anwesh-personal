@@ -38,6 +38,20 @@ I'm the **Co-founder, CTO & Chief Scientist at AI Standards** and the creator of
 
 ## Walkthroughs
 
+### Motion Studio walkthrough
+
+<details open>
+<summary><strong>Neural Loom demo</strong> · Try an effect and get the code</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/walkthroughs/motion-studio.webp">
+  <img src="assets/walkthroughs/motion-studio.gif" width="900" alt="Motion Studio opens Neural Loom, pins the Audit Lineage route to light the lattice, and shows the standalone React and TypeScript component.">
+</picture>
+
+Open Neural Loom, pin Audit Lineage to route a pulse through the lattice, and get the standalone React component. [Try Neural Loom](https://motion-studio-flame.vercel.app/?effect=neural-loom) · [Open the full-size GIF](assets/walkthroughs/motion-studio.gif?raw=true).
+
+</details>
+
 <details>
 <summary><strong>Watch Repo X-Ray</strong> · Trace a file change</summary>
 
@@ -62,18 +76,6 @@ Filter the Fieldnotes review to high-priority findings, then open the swallowed-
 
 </details>
 
-<details>
-<summary><strong>Watch Motion Studio</strong> · Try an effect and get the code</summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/walkthroughs/motion-studio.webp">
-  <img src="assets/walkthroughs/motion-studio.gif" width="900" alt="Motion Studio opens Neural Loom, pins the Audit Lineage route to light the lattice, and shows the standalone React and TypeScript component.">
-</picture>
-
-Open Neural Loom, pin Audit Lineage to route a pulse through the lattice, and get the standalone React component. [Try Neural Loom](https://motion-studio-flame.vercel.app/?effect=neural-loom) · [Open the full-size GIF](assets/walkthroughs/motion-studio.gif?raw=true).
-
-</details>
-
 ## What I'm building
 
 <a href="https://www.anwe.sh/builds">
@@ -86,7 +88,7 @@ Open Neural Loom, pin Audit Lineage to route a pulse through the lattice, and ge
 
 - [Plain Handoff](https://github.com/anwesh-personal/plain-handoff) keeps context portable across AI chats and editors with four plain-text files.
 - [Architecture Blueprint Ledger](https://github.com/anwesh-personal/architecture-blueprint-ledger) validates the evidence behind each component and connection in a system diagram.
-- [Motion Studio](https://github.com/anwesh-personal/motion-studio) ships standalone interactive effects for React and TypeScript. [Explore the demos](https://motion-studio-flame.vercel.app/).
+- [Motion Studio walkthrough](#motion-studio-walkthrough) shows a live effect and its standalone React component. [Repository](https://github.com/anwesh-personal/motion-studio) · [Effect catalog](https://motion-studio-flame.vercel.app/).
 - [Screen Walkthrough](https://github.com/anwesh-personal/screen-walkthrough) turns a script, narration, and screen recording into a product walkthrough.
 
 [Explore everything I've built](https://www.anwe.sh/builds) &nbsp;·&nbsp; [Work with me](https://www.anwe.sh/work-with-me)
