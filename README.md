@@ -36,6 +36,32 @@ I'm the **Co-founder, CTO & Chief Scientist at AI Standards** and the creator of
   </tr>
 </table>
 
+## Walkthroughs
+
+<details>
+<summary><strong>Watch Repo X-Ray</strong> · Trace a file change</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/walkthroughs/repo-xray.webp">
+  <img src="assets/walkthroughs/repo-xray.gif" width="900" alt="Repo X-Ray opens the Fieldnotes dependency graph, selects exports.ts, and traces three affected files in the blast radius view.">
+</picture>
+
+Select `exports.ts` in the Fieldnotes example to see the three files it could affect. [Open the full-size GIF](assets/walkthroughs/repo-xray.gif?raw=true).
+
+</details>
+
+<details>
+<summary><strong>Watch Agent Blackbox</strong> · Go from finding to diff</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/walkthroughs/agent-blackbox.webp">
+  <img src="assets/walkthroughs/agent-blackbox.gif" width="900" alt="Agent Blackbox filters the Fieldnotes review by severity and opens the exact changed line for a swallowed error.">
+</picture>
+
+Filter the Fieldnotes review to high-priority findings, then open the swallowed-error finding on the line that triggered it. [Open the full-size GIF](assets/walkthroughs/agent-blackbox.gif?raw=true).
+
+</details>
+
 ## What I'm building
 
 <a href="https://www.anwe.sh/builds">
